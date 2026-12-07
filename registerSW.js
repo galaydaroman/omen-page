@@ -1,0 +1,1 @@
+`serviceWorker`in navigator&&navigator.serviceWorker.register(`/omen-page/sw.js`,{scope:`/omen-page/`,type:`classic`,updateViaCache:`imports`});
